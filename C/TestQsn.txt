@@ -1,0 +1,50 @@
+//1)Define history of programming language and released year with developer name.(minimum 7 programming language)
+//2) wap to create a marksheet with given presentage and remark,
+//3) what is loop ? define types of loops with propper syntax.
+//4) what is the difff. between while, for and do-while loop.
+//5) Wap to check given number is armstrong number.
+6) Wap to check given number is perfect number.
+7) Wap to check given number is magic number.
+8) Wap to create this pattern:
+     * * * * *
+        * * * *
+           * * *
+              * *
+                 *
+              * *
+           * * *
+        * * * *
+     * * * * *
+9)
+     *
+   * *
+  * * *
+ * * * *
+* * * * *
+ * * * *
+  * * * 
+    * * 
+      *
+10)wap to print table with propper formate.
+11) print all prime number between 1 to 100.
+12) print spy between 100 to 1000
+13) Wap to check given number is biggest in 3 three numbers , using nested if.
+14)to find odd number in array without else.
+15) remove element from array with specific position.
+16) sort element of arrray.
+17) search character in given string using scanf().
+18) check given string is palindrom.
+19)print factorial number using NRPP
+20)Print pattern using NRNP
+ 1
+ 2 3
+ 4 5 6
+ 7 8 9 10
+
+21)create a structure with 5 fields of 10 employees and display data in table formate.
+22)create a header file "app.h" contain : addition, subscription, multiplication and division opearation.
+23) what is pointer? explain with suitable example and also define its type.
+24) write short note on bladimir putin  and donald trump.
+25) why prime minister Modi is famous , and write short note about modi-ji achievements
+or
+d/f between web application, website and single-page application and single alone application.

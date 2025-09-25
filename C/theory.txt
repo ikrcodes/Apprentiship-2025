@@ -1,0 +1,182 @@
+jump statement
+-----------------
+jump statement contains break, continue, and goto statements.
+jump statement send control to label.
+break keywords are used to stop forcefully execution of code.
+continue is used to skip current execution of code like loop and switch statement.
+goto is used to send execution block to label.
+
+Syntax-
+-------
+break;
+continue;
+
+label label_name;
+//statement
+goto label_name;
+
+==============================
+ARRAY :
+==============================
+array is a collection of similar data type. 
+It is used to store multiple values in single variable.
+array can't store different data type values.
+squre brackets [] is used for represent array;
+array starts index with 0 to length-1;
+
+syntax:
+--------------
+dataType array_name[size];
+
+arr[5]={10, 20, 30, 40,50}
+accesing values = arr[0]=10, arr[1]=20, arr[2]=30, arr[3]=40, arr[4]=50
+
+types of array:
+--------------------
+1. single dimensional array
+-----
+this is used for array traversal and represent only with single square brackets.
+Array traversal:
+-----------------
+insertion: insertion is used for insert data into the array, we can insert  data at any position of array or at end ofarray.
+selection: selection is used for select data from array.\
+updation: updation is used for update data in array.
+deletion: deletion is used for delete data from array.
+searching: searching is used for search data in array.
+sorting: sorting is used for sort data in array.
+
+Task=
+------
+update element into array(done)
+serch element in array(done)
+sort element in array
+remove element from array
+check prime number in array
+insert element with specific position(done)
+remove element from specific position(done)
+
+
+2. multi dimensional array:
+===========================
+this is used for stored data in rows and colomns, we can say that multidimensional array is used for matrix.
+we know that nested for loop concept are used in rows and colomns.
+
+syntax:
+-----------
+dataType array_name[size1][size2];
+
+explaination of matrix:
+------------------------
+1 2 3   00 01 02
+4 5 6 = 10 11 12
+7 8 9   20 21 22
+
+digonal-1 : 00 11 22 = 1 5 9
+digonal-2 : 02 11 20 = 3 5 7
+==============================
+
+
+STRING:
+----------
+String is a collection of characters of array, 
+strig terminates with "\0" , also known as null termination.
+string also start with 0 to length-1.
+
+some predefined functions in strig:
+-------------------------------------
+strlen(): this is used for find length of an string.
+gets(): this is used for user input also contain whitespace,
+getch(): this is also an input method use for input single character, but character always disable.
+getche(): this is also used for input character but character is visible.
+getchr(): this method is used for input strig but read only first character of string.
+put(): thisis used for display result or message, puts is not replaces printf method.
+strcpy(): this is used for copy string one to another.'
+strcmp(): this is used for compare string one to another.
+
+=========================================
+structure:
+-----------
+structure is a collection of heterogeneous data type, we can hold multiple values with diffrent data types.
+struct keyword are used to declare structure in c.
+we can declare structure always top of main function. structure data types hold diffrent memory location.
+
+
+Array Of Structure:-
+--------------------
+we know that array is a collection of of similar dataType.
+in this concept we can store multiple structure value in a single val variable.
+we know that array start index with o to length-1.
+
+Syntax:
+-------
+struct structure_name
+{
+    //body of structure
+}var_name[size]; 
+
+
+================================
+Union in C:
+------------
+Union also known as user defined data types, 
+union keyword are used to declare union,
+union also contains heterogeneous  dataType (diffrent different types of data).
+union allow to store data in same memory location;
+
+syntax:
+-------
+union union_name{
+    //body of union;
+    var 1;
+    var 2;
+}element;
+
+---------------------------------
+Nested Union:
+=============
+Nested union contains one or more union elements in another union elements.
+outer union element acces innner union element with dot(.) operator;
+
+syntax:
+-------
+union outer_unio-Name{
+    var1;
+    var2
+    union inner_union_name{
+        var1;
+        var2;
+    }element2;
+}element1;
+
+=====================
+pointer:
+---------
+pointer is a variable that store mmemory addres in another variable,
+pointer get the memory addres of given variable,
+Astric(*) symbol are used to declare in pointer;
+syntax:
+--------
+int *var_name; //declaration integer type pointer.
+char *var_name; //declaration integer type pointer.
+
+Address of operator(&) this is used for get the memory addres of variable;
+syntax:
+int a=1;
+int *ptr=&a;
+---------------------
+Dereference operator(*): this isused for acces ppointer value of memory location.
+
+null pointer:
+-------------
+int *p=null;
+
+====================
+Recursion:
+-----------
+Recursion is a concept where a function calling itself untill given condition is true;
+syntax:
+-------
+int fun(int n){
+    //condition
+    fun(n);
+}

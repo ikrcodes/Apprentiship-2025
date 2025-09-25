@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>amazon clone</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=location_on" />
+</head>
+<body>
+    <!--Navbar 1-->
+    <nav class="nav nav-bg fixed">
+        <div class="logo">
+            <img src="img/logo.png" alt="logo">
+        </div>
+        <div class="location">
+            <span class="material-symbols-outlined">
+                location_on
+            </span>
+            <div style="font-size: 12px;">
+                <p style="font-family: roboto;">Delivering to Lucknow 226001</p>
+                <h3 style="font-family: poppins;">Update Location</h3>
+            </div>
+        </div>
+        <div class="search-bar">
+            <div style="height: 40px; background-color: white; display: flex; flex-direction: row;align-items: center; ">
+                <button style="padding: 10px; border: none; height: 100%">All</button>
+                <input type="text" placeholder="search amazon.in" style="width: 350px; height: 40px; background-color: transparent; border: none; font-size: 18px; ">
+                <button style="padding: 10px; height:100%; background-color: #F3A847; border: none; cursor: pointer;"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+        </div>
+        <ul class="menu" style="color: white; display: flex; gap: 20px; ">
+            <li style="display: flex; align-items: center; list-style: none;">
+                <img src="img/flag.png" alt="" height="20px">
+                <Select style="border: none; background-color: var(--nav-bg); color: white;font-size: 16px; ">
+                    <option value="English"> English</option>
+                    <option value="English"> Hindi</option>
+                </Select>
+            </li>
+            <li style="font-size: 12px; list-style: none;">
+                <p>hello, sign in</p>
+                <h3>Accounts & Lists</h3>
+            </li>
+            <li  style="font-size: 12px; list-style: none;">
+                <p>Returns</p>
+                <h3>& Orders</h3>
+            </li>
+        </ul>
+        <div class="cart" style="color: white; font-size: 20px; display: flex; align-items: center;"><img src="img/cart.png" alt="" height="30px">Cart</div>
+    </nav>
+    <!--Navbar 2-->
+    <nav class="nav2">
+        <div><i class="fa-solid fa-bars"></i> All</div>
+        <div>Fresh</div>
+        <div>MX Player</div>
+        <div>Sell</div>
+        <div>Bestsellers</div>
+        <div>Mobiles</div>
+        <div>Today's Deals</div>
+        <div>Prime</div>
+        <div>Customer Service</div>
+        <div>New Releases</div>
+        <div>Electronics</div>
+        <div>Fashions</div>
+        <div>Home & Kitchen</div>
+        <div>Amazon Pay</div>
+    </nav>
+    <!--Slider-->
+    <div class="slider">
+        <img src="img/slider1.jpg" alt="">
+    </div>
+    <!--Product section 1-->
+    <div class="hero-section">
+        <div class="card">
+            <h3>Revamp your home in style</h3>
+            <div class="grid-container">
+                <div class="grid-item">
+                    <img src="img/bedsheet.jpg" alt="Cushion covers">
+                    <p>Cushion covers, bedsheets & more</p>
+                </div>
+                <div class="grid-item">
+                    <img src="img/home-decor.jpg" alt="">
+                    <p>Figurines, vases and more</p>
+                </div>
+                <div class="grid-item">
+                    <img src="img/storage.jpg" alt="">
+                    <p>Home storage</p>
+                </div>
+                <div class="grid-item">
+                    <img src="img/light.jpg" alt="">
+                    <p>Lighting solutions</p>
+                </div>
+            </div>
+            <a href="#" class="explore">Explore all</a>
+        </div>
+        <div class="card">
+            <h3>Appliance for your home| up to 50% off</h3>
+            <div class="grid-container">
+                <div class="grid-item">
+                    <img src="img/ac.jpg" alt="">
+                    <p>Air conditioners</p>
+                </div>
+                <div class="grid-item">
+                    <img src="img/frige.jpg" alt="">
+                    <p>Refrigerators</p>
+                </div>
+                <div class="grid-item">
+                    <img src="img/microwave.jpg" alt="">
+                    <p>Microwaves</p>
+                </div>
+                <div class="grid-item">
+                    <img src="img/washing-machine.jpg" alt="">
+                    <p>Washing machines</p>
+                </div>
+            </div>
+            <a href="" class="explore">Explore all</a>
+        </div>
+        <div class="card">
+            <h3>Starting ₹149| Headphones</h3>
+            <div class="grid-container">
+                <div class="grid-item">
+                    <img src="img/boat.jpg" alt="">
+                    <p>Starting ₹249| boat</p>
+                </div>
+                <div class="grid-item">
+                    <img src="img/boult.jpg" alt="">
+                    <p>Starting ₹349| Boult</p>
+                </div>
+                <div class="grid-item">
+                    <img src="img/noise.jpg" alt="">
+                    <p>Starting ₹649| noise</p>
+                </div>
+                <div class="grid-item">
+                    <img src="img/zebronics.jpg" alt="">
+                    <p>Starting ₹149| zebronics</p>
+                </div>
+            </div>
+            <a href="" class="explore">Explore all</a>
+        </div>
+        <div class="card">
+            <h3>Sign in for your best Experience</h3>
+            <a href="" style="background-color:#FFD814; border-radius: 20px; padding: 10px; text-decoration: none; font-size: 18px; color: black; width: 80%; margin: 20px auto;"> sign in securely</a>
+        </div>
+    </div>
+    <!--product section 2-->
+    <div class="hero-section">
+        <div class="card">
+            <h3>Under ₹449| Deals on home improvement..</h3>
+            <div class="grid-container">
+                <div class="grid-item">
+                    <img src="img/Cleaning_wipes__.jpg" alt="">
+                    <p>under ₹199| cleaning supplies</p>
+                </div>
+                <div class="grid-item">
+                    <img src="img/Shower_head.jpg" alt="">
+                    <p>under ₹399| Bathroom..</p>
+                </div>
+                <div class="grid-item">
+                    <img src="img/Tools.jpg" alt="">
+                    <p>under ₹499| Home tools</p>
+                </div>
+                <div class="grid-item">
+                    <img src="img/Wallpapers.jpg" alt="">
+                    <p>under ₹299| wallpapers..</p>
+                </div>
+            </div>
+            <a href="" class="explore">Explore all</a>
+        </div>
+        <div class="card">
+            <h3>Automative essentials| upto 60% off</h3>
+            <div class="grid-container">
+                <div class="grid-item">
+                    <img src="img/Glasscare2x..jpg" alt="">
+                    <p>cleaning acessories</p>
+                </div>
+                <div class="grid-item">
+                    <img src="img/Rim_tyrecare.jpg" alt="">
+                    <p>Tyre and rim care</p>
+                </div>
+                <div class="grid-item">
+                    <img src="img/Vega_helmet.jpg" alt="">
+                    <p>Helmets</p>
+                </div>
+                <div class="grid-item">
+                    <img src="img/Vaccum.jpg" alt="">
+                    <p>Vaccume cleaner</p>
+                </div>
+            </div>
+            <a href="" class="explore">Explore all</a>
+        </div>
+        <div class="card">
+            <h3>Get your desired tv screen size| Starting</h3>
+            <div class="grid-container">
+                <div class="grid-item">
+                    <img src="img/pc2.jpg" alt="">
+                    <p>budget TVs save extra| no cost</p>
+                </div>
+                <div class="grid-item">
+                    <img src="img/pc2_2.jpg" alt="">
+                    <p>4k TVs upto 24 months| no cost EMI</p>
+                </div>
+                <div class="grid-item">
+                    <img src="img/pc2_3.jpg" alt="">
+                    <p>Big screen | free installation</p>
+                </div>
+                <div class="grid-item">
+                    <img src="img/pc2_4.jpg" alt="">
+                    <p>Ultra premium TVs</p>
+                </div>
+            </div>
+            <a href="" class="explore">Explore all</a>
+        </div>
+        <div class="card">
+            <h3>Starting ₹199| Amazon brands and more</h3>
+            <div class="grid-container">
+                <div class="grid-item">
+                    <img src="img/PC_QC_HOME_SIZE_372_2.jpg" alt="">
+                    <p>Starting ₹199| bedsheets</p>
+                </div>
+                <div class="grid-item">
+                    <img src="img/PC_QC_HOME_SIZE_372_3.jpg" alt="">
+                    <p>Starting ₹199| curtains</p>
+                </div>
+                <div class="grid-item">
+                    <img src="img/PC_QC_HOME_SIZE_372_4.jpg" alt="">
+                    <p>minimum 40% off ironing board and more</p>
+                </div>
+                <div class="grid-item">
+                    <img src="img/PC_QC_HOME_SIZE_372_1.jpg" alt="">
+                    <p>Upto 60% off home decore</p>
+                </div>
+            </div>
+            <a href="" class="explore">Explore all</a>
+        </div>
+    </div>
+    <!--Bottom section-->
+    <div style=" background-color: white; text-align: center;">
+        <br>
+        <hr style="margin-top: 20px;">
+        <h3 style="font-size: 25px; margin: 20px 0px;">See personalized recommendations</h3>
+        <a href="" style="text-decoration: none; padding: 10px 80px; background-color: #FFD814; border-radius: 20px; color: black; margin-top: 20px; font-size: 18px;">Sign in</a>
+        <p  style="font-size: 16px; margin: 20px 0px;">New Customer? <a href="">start here</a></p>
+        <hr>
+        <br>
+    </div>
+    <div style="background-color: #37475A; text-align: center; padding: 20px 0px;">
+        <a href="" style="text-decoration: none; color: white; font-size: 18px;">Back to Top</a>
+    </div>
+    <!--Footer-->
+    <footer style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;">
+        <div style=" padding: 50px 70px;">
+            <h3>Get to Know Us</h3>
+            <p>About Amazon</p>
+            <p>Careers</p>
+            <p>Press Releases</p>
+            <p>Amazon Science</p>
+
+        </div>
+        <div style=" padding: 50px 70px;">
+            <h3>Connect with us</h3>
+            <p>Facebook</p>
+            <p>Twitter</p>
+            <p>Instagram</p>
+        </div>
+        <div style="  padding: 50px 70px;">
+            <h3>Make money with us</h3>
+            <p>Sell on amazon</p>
+            <p>Sell under amazon accelarator</p>
+            <p>Protect and build your brand</p>
+            <p>Amazon global selling</p>
+            <p>Supply to amazon</p>
+            <p>Become an affiliate</p>
+            <p>Fullfillment by amazon</p>
+            <p>Advertise your project</p>
+        </div>
+        <div style=" padding: 50px 70px;">
+            <h3>Let us help you</h3>
+            <p>Your account</p>
+            <p>Return center</p>
+            <p>Recall and product safety alerts</p>
+            <p>100% purchase protection</p>
+            <p>Amazon app download</p>
+            <p>Help</p>
+        </div>
+    </footer>
+    <footer style="background-color: #131921; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; font-size: 16px;">
+
+        <div style=" padding: 50px 70px;">
+            <p>AbeBooks</p>
+            <p>Books, art & collectibles</p>
+            <p>Amazon web service</p>
+            <p>Scalable Cloud</p>
+            <p>Computing Services</p>
+            <p>Audible</p>
+        </div>
+        <div style=" padding: 50px 70px;">
+            <p>Download</p>
+            <p>Audio Books</p>
+            <p>IMDb</p>
+            <p>Movies, TV & Celebrities</p>
+            <p>Shopbop</p>
+            <p>Designer</p>
+            <p>Fashion Brands</p>
+        </div>
+        <div style="  padding: 50px 70px;">
+            <p>Amazon Business</p>
+            <p>Everything For Your Business</p>
+            <p>Protect and build your brand</p>
+            <p>Amazon global selling</p>
+        </div>
+        <div style=" padding: 50px 70px;">
+            <p>Prime Now</p>
+            <p>2-Hour Delivery on Everyday Items</p>
+            <p>Amazon Prime Music</p>
+            <p>Amazon Prime Music
+100 million songs, ad-free
+Over 15 million podcast episodes</p>
+
+        </div>
+    </footer>
+    <hr>
+    <footer style="background-color: #131921; padding: 5px 0px; margin: 0;">     
+        <p style="text-align: center;">Conditions of Use & Sale Privacy Notice Interest-Based Ads © 1996-2025, Amazon.com, Inc. or its affiliates</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,1904 @@
+c notes
+
+control statement :
+
+===========================
+
+simple if:
+
+---
+
+1\) if statement:
+
+---
+
+if is a keyword used for check single condition.
+
+if condition are true then block  of code will be executed.
+
+syntax:
+
+---
+
+if (condition)
+
+{
+
+//statement;
+
+}
+
+2); ladder if
+
+---
+
+else if keyword are used in ladder .ladder if is used for check multiple condition .condition check line by line .if condition is true then
+
+block of code will be executed otherwise else bolock executed .
+
+syntax:
+
+---
+
+else(condition)
+
+//statement;
+
+else if (condition2)
+
+//statement;
+
+
+
+
+
+
+
+else
+
+//statement;
+
+
+
+3)nested if
+
+---
+
+nested if condtion one or more if and else statement  inside  another if and else statement .
+
+inner condition depend on outer condition.
+
+syntax:
+
+---
+
+if (condition)
+
+{
+0 
+if (condition)
+
+//statement;
+
+else
+
+//statement;
+
+else
+
+if(condition)
+
+//statement;
+
+else
+
+if(condition)
+
+//statement;
+
+else
+
+//statement;
+
+else
+
+if(condition)
+
+//statement;
+
+else
+
+//statement
+
+4)else
+
+---
+
+else also a key words used in controle statement.
+
+when if condition is false then else block executed.
+
+syntax:
+
+---
+
+if (condition )
+
+//statement;
+
+else
+
+//statement;
+
+switch  statement ;
+
+switch is key word  used in switch statement.
+
+switch cantain break ,case and default keywords.
+
+break is used for stop forcefully execution of switch .
+
+case is provide condtion of switch statement .
+
+if no any case are execute then default case will be executed
+
+syntax:
+
+---
+
+switch (var-name){
+
+case1
+
+//statement ;
+
+break
+
+case2:
+
+//statement;
+
+break;
+
+.
+
+.
+
+default:
+
+//statement;
+
+break;
+
+}
+
+
+
+LOOP STATEMENT :
+
+LOOP Statement  used for execute code again and again until given condition is true are true.
+
+type of loop:
+
+.................
+
+entery controle loop:
+
+---
+
+while loop:
+
+---
+
+while is a keyword used in loop statement.
+
+while contain only condition .
+
+while loop contain one or more while loop inside another loop.
+
+syntax;
+
+---
+
+initialization ;
+
+while (condition)
+
+{
+
+//statement;
+
+updation;
+
+}for loop:
+
+---
+
+for also a keyword used in loop statement .
+
+for contain three parameter first in initialization ,condition and then updation .
+
+syntax:
+
+for(initialization; condition ; updation)
+
+{
+
+//body of loop;
+
+}
+
+or initialization;
+
+for (;condition;)
+
+{
+
+//body of loop;
+
+}
+
+2\)
+
+exit controle loop:
+
+---
+
+do and while keyword are used i exit controle loop
+
+in this concept condition check at last and code execute once.
+
+syntax:
+
+do
+
+{
+
+//body of loop
+
+updation;
+
+}
+
+
+
+
+
+jumstatement
+
+---
+
+jum staement  contain break ,continue and goto keyword .
+
+jum statement send controle to lable.
+
+break keyword are used to stop forcefully execution of code
+
+continue is used for skip  current execution of code like loop and switch statement ,.
+
+goto is used for send execution block to lable.
+
+syntax;
+
+---
+
+break;
+
+continue;
+
+
+
+lable lable\_name:
+
+//statement
+
+goto lable\_name;
+
+
+
+
+
+
+
+ARRAY:
+
+---
+
+array is a collection of similer data type .
+
+similer data type means same data type .
+
+array can storr multiple  data type value.
+
+array can nat store different data type value.
+
+square breacket\[] is used for represent Array.
+
+Array startindex with 0to lenth -1
+
+ 
+
+
+
+
+
+
+
+type of array
+
+---
+
+1\) single dimensional array......
+
+this is used for array traversal and represent only with single square brackets.
+
+Array traversal:
+
+---
+
+insertion:
+
+---
+
+insertion we can insert  data into last or insert data into index,
+
+2\. Selection
+
+---
+
+this is used for display element array
+
+3..updation
+
+used for update into array.
+
+4.. Deletion:
+
+used for delete data into array
+
+5..searching :
+
+---
+
+search data into array .
+
+sorting:
+
+we can sort data from array.
+
+2..------------------------
+
+multi dimensional--------
+
+multi dimensional array is used for store data in rows and columns .we can say that multi dimensional araay
+
+is used for matrix.We  know that nested for loop concept are used in rows and columns.
+
+
+
+syntax.
+
+---
+
+data\_type array\_name\[size1]\[size2];
+
+Explanation of matrix:
+
+1 2 3    00 01 02
+
+4 5 5    10 11 12
+
+5 6 6 =   20 21 22
+
+
+
+diagonal 1: 00 11 22
+
+             1 5 6
+
+ 
+
+\-
+
+             3 5    5
+
+
+
+
+
+arra\[5]={10,20,30,40,50.}
+
+index-0 1 2 3 4
+
+value = array\[0]=10
+
+         array\[1]=20
+
+        array\[2]=30
+
+        array\[3]=40
+
+         array\[4]=50
+
+
+
+
+
+task...........
+
+..................
+
+wap to update element into array.
+
+.......search element into array.
+
+........sort element into array.
+
+.........remove element from array.
+
+...........check prime number in array.
+
+............insert element with specific position.
+
+.............remove element with specific position.
+
+......average into array
+
+........ sum into array
+
+
+
+
+
+2 3 4
+
+5 6 7
+
+8 9 2 
+
+for(r=0;r<3;r++)
+
+{
+
+for(c=0;c<3;c++)
+
+{
+
+scan("%d",\& array\[r]\[c]);
+
+}
+
+}
+
+print("\\n")
+
+
+
+
+
+
+
+31/7/2025
+
+
+
+1. string
+2. function
+3. structure
+4. union
+5. pointer
+6. recursion
+7. 
+8. 
+
+
+
+STRING ========
+
+================
+
+string is a collection of corrector of  array. string is terminate \\0 also known as null termination
+
+string also start with 0to length -1 .
+
+sum predefine function in string .
+
+string.h header file are used for string function .
+
+1. 
+2. strlen(): this is used for find length of given  string.
+3. 
+4. gets():this is used for user input also contain white space .
+5. 
+6. getch (): getch() is also a input method used for input single character but character always disable .
+7. 
+8. getche (): this is used for also input character but character is visible.
+9. 
+10. getchar(): this method is used for input string but read only first character of string .
+11. 
+12. puts():  puts(): is used for display result or message. Puts is not replace printf method.
+13. 
+14. stropy(): this method is used for copy string one to another .
+15. 
+16. strcmp():this is used for compare string one to another etc
+4/08/2025
+
+Function
+-------------
+function is a block of code used for specifictask function.
+function also as a method in Oops language.
+
+Function expression:-----------------------------------------
+
+function decleartion:- 
+  In this concept declare function with any name. and terminate with semi colon(;).
+  function declartion always.
+
+function definiation:-
+function definiation is contain all logical concept according
+
+function calling:-
+function calling is always in main() function
+
+Types of function:-----------------
+1)Pre-define function:-
+pre-define function already define in complier like prinrf(), scanf(),, getch() etc.
+
+2)User define function:-
+user define function always define by user.
+  
+types of user define:--
+1)No return but no passing parameter:-
+   void keywordis used in no return function.
+   always display result in same function.
+
+2)No return but passing parameter:-
+  void keyword is used in no return function.
+  in this parameter concept we use only formal variable and given value on calling time.
+
+3)Return but passing parameter:-
+  return keyword are used in return type function.
+  data type is used in return type method.
+
+4)Return but no passing parameter:-
+  Test return keyword are used in no return type function.
+  data type is used in no return type method.
+
+
+---------------------------------------------------------------------------------------------------------------------------------
+
+
+
+TASK;;;.................
+
+........................
+
+..........................
+
+...........
+
+1. wap convert first  character upper character . 
+2. wap search element into the string .
+3. wap to marge bothe string without any function 
+4. Wap short name of given name 
+5. Wap replace string in given string 
+6. wap write a program palindrome .
+7. wap Reverse of string 
+8. wap reverse of word string .
+9. wap check emain ,mobil, are simple text in given string .
+10. wap to check how many the avlabel string 
+
+
+
+function task:
+----------------------------------
+Cheak prime number 
+Fibonacci print
+Check palindrome
+Check perfect
+Cheak string palindrom
+
+structure:
+------------
+structure is a collection of heterogeneous data type.
+we can hold multiple values with different data type .
+struct keyword are used to declare structure always top of main function.
+structure data type hold different memory location.
+dot(.)
+ operator is used for acceses structure element 
+syntx;
+
+struct structure_nam{
+// boday of structer 
+}
+array of structure:
+----------------------
+you know that array is a collection simlar data type.
+in this concept we can store mulitiple structure valuse.
+we know that array start index with 0 to length -1.
+
+syntax:
+------------
+struct structure_name
+{
+} // var_name[size];
+
+Union:
+ ==================
+ union is also known as user define data type.
+ union  keyword are used to declare union.
+ unoin also contain heterogenious data type.
+ union allow to store data in same memory location.
+
+ Syntax:
+ -----------
+ union union_name
+ {
+    var 1;
+    var 2;
+    .
+    .
+ }elemnt;
+
+ Nested Union:
+ ==========================
+ Nested union contain one or more union elements in another union elements.
+ outer union element access inner union element with dot(.) operator.
+ 
+ Syntax:
+ =======================
+ union union_name 
+ {
+    var 1;
+    var 2;
+    union union_name2
+    {
+        var 1;
+        var 2;
+    }ele2;
+ }ele1;
+
+
+ Pointer:
+ ========================
+ pointer is a variable that store memory address in another variable.
+ pointer get the memory address of given variable.
+ Astric(*) symbol are used to declare on pointer.
+
+
+ Syntax:
+ =====================
+ int *var_name; // declaration integer type pointer
+ char *var_name; // declaration character type pointer
+
+ Address of operator(&): this is used for get the memory address of variable.
+
+ Syntax:
+ --------------------
+ int a=1;
+ int *p=&a;
+
+ Dereference operator (*): this is used for access pointer value of memory location.
+
+ Null pointer:
+ =============================
+ int *p=NULL;
+
+
+
+
+==================
+-----------------
+Recuersion 
+--------------
+function calling it self untile condition is true .
+
+
+
+
+HTML
+==================
+
+
+1. html is a hyper text markup language.
+2.this is used for create web page or websites.
+3.HTML devided into two section : first
+4 html used tags 
+5.tags are that enclose anguler bracket.
+6.html developed by tim berner,s lie 1991.
+head section
+--------------
+there are 8 tag used 
+1. title tag 
+2.style tag: style is used for internal css .
+3.script tag :script tag is used for link javascript tag .
+4.noscript tag :no script used for check brwser java script enable or disable .
+5. base tag:base used for static webpage 
+6.command tag:
+7.link tag: different web page ko add krane ke kiey used kiya jata h 
+8.meta tag; meta used for contain webspage  information.
+
+
+type of tags:
+----------------
+1.self closing tag;
+-----------------------
+that agse are close itself are called self closing tag.
+Ex: <tag_name prop1="value" pro2="value"/>
+
+2. container tag:
+--------------------
+that tags are contain nested tag are called container tag.
+<tag_name prop1="value">...........</tagname>
+
+body section tag::
+-------------------
+there are many tags are used in body section
+
+ some importent tags:
+--------------------
+1.Heading tag:
+Heading tags are used to impleament heading in webpage.
+<h1>.......</h1>
+<h2>.......</h2>
+<h3>.......</h3>
+<h4>.......</h4>
+<h5>.......</h5>
+<h6>......</h6>
+
+2.text tags:
+------------
+text tags are used to write text.
+ex:
+<span>......</span>
+<font>.....</font>...........property color and size.                    
+<label>......</label>
+3.image tag:
+image tag are used to insert image .image tag is self closing tag.
+ex: <img src="image_path"/>
+
+4. forating tag:
+--------------------
+<b>........</b> bold
+<i>........</i>
+<u>........</u>
+<em>.......<em>..........same like as italic
+<strong>...</strong>...same like as bold tag
+pre tag.
+
+====================================================================
+22-08-2025
+--------------
+List tag
+--------------
+
+type of list 
+............
+1 order list :  in order list is a data show 1,2,3 .
+syntax: ol
+2.unorder list: unorder show in bulete point.
+syntax:ul
+property of list 
+...................
+show bullte ,1,2,3 A,B,C..........etc.
+
+
+
+table
+.................
+combination of row and column are table 
+1.table tag used for create tab le
+2.table tag property :-1.border used for create table border .
+                       2height and width ; it used for table height and width
+3.bg color: table back ground color.
+4. border color used for table border color 
+5.cell spacing:it is a used for cell outer space .
+6.cell pading.:it is a use for cell inner spacing.
+tag thead:-thead use for table heading 
+th:th used for table heading .
+tr:used for table row.
+td:used for table data.(properties':row span col span):used for table possion left right simble 
+tfoot:used for table footer.
+tbody:used for table body.
+
+
+form
+.......
+form tag used for user input
+prperty: form action method Enctype 
+Action: action used for response  particuler page.
+method:method used for form data gate and post enctype.
+enctype:used for file upload.
+
+form nested tag:
+.................
+input tag:input tag used for user input.
+properties 
+1.type
+2.id
+3.class.
+4.min lenght.
+5.placeholder
+6.readonly.
+7.required 
+8.select
+9.
+
+value of type
+.............
+.text
+.email
+.pass
+.submit
+.button
+.reset
+.radio
+.button:
+file:
+date:
+color:
+datetime local
+disable
+title  
+
+
+*textarea tag:use for multi-line input
+*button:used for dummi button
+
+
+
+==================================
+CSS (Cascading Style Sheet):
+------------------------------
+CSS stands for cascading style sheets.
+it is not a programming language, but a styling language.
+css is used to describe the style and presentation of HTML documents.
+Remember: For styling there must be some content. that is why we studied HTML first.
+
+Basic Syntax:
+--------------
+The basic syntax of css has three part: Selector, property and value.
+
+selector{
+  property:value;
+}
+
+Example:
+h1{
+  color:red;
+}
+::-> here 'h1' is the selector, 'color' is the property and 'red' is the value.
+
+INCLUDING CSS IN HTML:
+----------------------
+there are three ways to to include css in html.
+
+1)Inline CSS:
+------------
+Style is written directly inside the tag using 'style' atribute.
+Example: <h1 style="color:red">Hello</h1>
+
+2)Internal CSS:
+---------------
+Written inside <style></style> tag in the same Html file. 
+Example:
+<style>
+  h1{
+    color:red;
+  }
+</style>
+
+3) external CSS:
+-----------------
+written in a seperate file with .css extension and link this css file in head section of html file with <link/> tag.
+Example:
+<link rel="stylesheet" href="style.css"/>
+Note: inline style has the highest priority. then then internal and then external.
+
+COLOR PROPERTY:
+==================
+The "color" property is used to set the text {forground} color.
+example:
+
+color:red;
+color:green;
+color:blue;
+
+BACKGROUND-COLOR PROPERTY:
+===========================
+the background color property is used to set the background color of an element.
+example:
+background-color:red;
+background-color:green;
+
+Color Systems:
+---------------
+There are diffrent ways to define colors in css.
+1)RGB(Red, green,blue);
+example: color:rgb(255,0,0);
+2)RGBA(Red, green,blue,alpha);
+example: color:rgba(255,0,0,0.5);
+3)Hexadecimal(Base-16)
+example: color:#ff0000;
+
+CSS Selectors:
++++++++++++++++
+Selectors tells Css which elements to be style.
+1) Universal Selector: *{}
+2) Element/Tag Selector: h1{}
+3) Id Selector: #idname{}
+4) Class Selector: .className{}
+
+Text Properties in css:
+=========================
+
+
+
+
+
+CSS Units:
+==========
+px(pixels): most commonly used (96px=1inch)
+%(percantage):Relative to parrent element size.
+em: Relative to the font size of the same element.
+rem:Relative to the root(html) font size.
+vh/vw: Relative to viewPort height/width;
+
+Example: button{font-size:2em; border-radius:1em}
+
+Box-Model:
+=========
+Every element is a box consisting of:
+Content->padding->Border->margin
+
+height & width: control the content area size.
+border: border:2px solid black;
+border-radius: 10px (rounded corners), 50%(circle);
+padding: space inside border.
+margin:space outside border;
+
+Note: shorthand-> padding:10px 20px 30px 40px; (top right bottom left);
+
+Display and visibility
+========================
+display:inline; => only takes needed space;
+display:block;  => takes full width.
+display:inline-block; => inline+marging and padding allowed.
+display:none; => removes element.
+
+visibility:hidden; =>hide elements but keeps space reserved.
+
+Positioning
+===========
+position:static; (by-default)
+position:relative (relative to itself)
+position:absolute (relative to nearest positioned ancestor)
+position:fixed(relative to viewPort)
+position:sticky(sticky based on scroll)
+
+z-index:value; (controlls which elements appears n the top.)
+
+Background image:
+==================
+background-image:url("image_url"); (set an image as a background)
+background-size:cover/fit/contais/auto;
+background-repeat:no-repeat/repate-x/repeat-y;
+
+Flexbox:
+=========
+Flexbox is a one dimensional layout system.
+First set container=> display:flex;
+
+Flex container properties:
+-flex-direcion: row/colomn/row-reverse/column-reverse
+-justify-content: flex-start/flex-end/center/space-between/space-evenly
+-align-items: flex-start/flex-end/center/stretch
+-flex-wrap: nowrap/wrap.
+
+Flex items properties:
+-align-self: override align-itemsfor one item
+-flex-grow: how much items grows;
+-flex-shrink:how much item shrinks
+
+Media Quaries
++++++++++===+++
+media Quaries make websites responsive.
+Example: 
+width<300px -> dive becomes green
+width: 300-400px -> pink
+width: 400-600px -> red
+width> 600px -> yellow
+
+code:
+@media(max-width:300px){
+  div{
+    background-color:green;
+  }
+}
+
+@media(min-width:300) and (max-width:400){
+  div{
+    background-color:pink;
+  }
+}
+
+@media(min-width:400) and (max-width:600){
+  div{
+    background-color:red;
+  }
+}
+@media(min-width:600px){
+  div{
+    background-color:yellow;
+  }
+}
+
++++++++++++++++++++++++++++++++++++++++
+What is Botstrap:
+++++++++++++++++++++
+Bootstrap is a frontend framework of css+javascript. 
+it is a collection of predefined CSS classes for quick webpage design.
+Used for creating responsive and mobile first websites.
+provide both external css and js file.
+
+Bootstrap Folder structure:
++++++++++++++++++++++++++++
+when you download Bootstrap, you get 3 main folders:
+1) CSS: Contains predifined external stylesheet.
+bootstrap.min.css-> main compressed css.
+
+font-awesom.min.css: icons support.
+fonts: contains font icons (used with font awesome)
+
+js: js contains javascript libraries for functionality.
+bootstrap.js: Bootstrap javascript features.
+jquery.js: jquery.min.js-> jquery dependency.
+
+=========Classes in Bootstrap==============
+1] Text Classes:
+----------------
+text-left -> Align text to left.
+text-center -> align text to center.
+text-right ->
+text-muted -> Muted/gray text.
+text-primary:primary (blue) text.
+text-succes : green text.
+text-info : light blue text.
+text-warning : orange-text.
+text-danger : Danger red text.
+text-uppercase:
+text-lowercase;
+text-capitalize:
+
+2] image classes.
+---------------------
+img-responsive: makes image responsive
+img-thumbnail: Adds Border and padding.
+img-circle: makes image circular.
+img-rounded: rounded corners.
+
+3] Button classes:
+------------------
+btn-default : gray button
+btn-primary
+btn-succes
+btn-info
+btn-warning
+btn-danger
+btn-lg 
+btn-sm 
+btn-xs
+btn-block 
+
+4] Table Classes:
+------------------
+table: basic table.
+table-striped: Alternate row colors
+table-bordered:  Adds border
+table hover  
+
+5] Form Classes:
+================
+.form control: style input, text-area and select
+.checkbox: checkbox input
+.raddio :
+.input-group: Group inputs with addons
+
+6] Pannel Classes:
+==================
+panel: creates panel section.
+panel-heading: 
+panel-body:
+panel-primary:
+panel-succes:
+panel-danger:
+
+7] Navbar-classes
+===================
+navbar: Base navbar.
+navbar-default: light navbar
+navbar-inverse: Dark-Navbar
+navbar-nav: for links 
+navbar-brand: logo/brand
+
+8]Alert Classes:
+================
+alert: base alert
+alert-succes: green alert
+alert-info: blue alert
+alert-danger: red alert
+
+9] Progress Bar classes:
+==========================
+progress: Base progress
+progress-bar: inner bar
+progress-bar-success: green bar
+progress-bar-info: blue bar
+progress-bar-warning : orange-bar
+progress danger: red bar.
+
+10] List-group:
+-------------------
+.list-group: base list
+list-group-item: item
+.active: highlight item
+
+11] Modal:
+-----------
+modal: base maodal 
+modal-dialog : dialog-wrapper,
+modal-content:
+modal-header
+modal-body
+modal-footer
+
+12] Grid system:
+------------------
+.col-xs-* : Extra small devices
+.col-sm-*: small <= 768px
+.col-md-*: medium devices
+.col-lg-*: large classes
+
+=============================================================
+
+jquery:
+----------
+jquery is a library of javascript.
+jquery is developed by john Resig in 2006.
+jquery is works with DOM(document object Model.)
+jquery punchline is write less do more.
+jquery is pure case sensitive.
+$ (doller) symnol is used for represent jquery.
+$ also known as factory function of jquery.
+jquery is also used for client side validation.
+if we want to use jquery then first download jquery library from www.jquery.com
+
+selector in jquery:
+------------------
+1) id selector:
+-------------
+# symbol is used to access element with id property.
+Syntax:
+-----------
+$("#id_name").ready(function){
+//statement
+})
+
+2)class selector:
+dot(.) symbol is used to access element with class property.
+Syntax:
+--------
+$(".class_name").ready(function){
+//statement
+})
+
+3) tag selector:
+----------------
+In this concept we can access with tag name.
+Syntax:
+--------
+$("tag_name").event(function){
+//statement;
+})
+
+4) property selector:
+---------------------
+accessing with property name.
+Syntax:
+-----------
+$(tag[property_name=value]).events(function(){
+//statement
+})
+
+5) compound selector:
+--------------------
+this is the combination of two or more selectors.
+Syntax:
+--------
+$(selector1,selector2).events(){
+.......
+}
+
+Output methods in jquery:
+--------------------
+alert(): It provides popup box for display result or messages.
+alert() available in window object
+
+Syntax:
+------
+window.alert("any_text");
+or 
+alert("any_text);
+
+console.log():
+-------------
+it's used for display data or output on console  of browser
+
+console.log("any_text");
+
+write():
+------------
+write() is available is document object and contain all html elements.write() also used for display result or output.
+syntax:
+--------
+document.write("any_text");
+
+css():
+--------
+this is used for apply dynamic style to any content.
+Syntax:
+---------
+Single css:  $("element").css("property","value");
+
+Multiple css:  $("element").css({"property1":"value","prop":"val".....});
+
+attr():
+--------
+this function is used for apply attribute/property of any element of html.
+
+Syntax:
+---------
+$("element").attr("property","value");
+
+val():
+-------
+val() is used for set and get value of  form controls.
+
+text():
+-------
+text() is used for set and get text from text tag of html.
+
+html():
+--------
+this is used for set and get text from any tag of html same as (javascript innerHTML).
+
+Event of thml:
+----------
+ready():
+---------
+this is used for work with page load.
+
+click():
+this is used for click button or any tag.
+doubleclick():  this is used for double click any button or tag.
+
+keyuup(): 
+
+keypress():
+
+keydown():
+
+blur():
+
+hover():
+
+focus():
+
+mouseover():
+
+mouseenter():
+
+
+typecasting:
+----------
+typecasting is a process which convert one data type to another data type . when small data type covert to big data type called boxing and when big data type convert small data type called unboxing.
+
+Convert into integer:
+----------
+parseInt(): this method is used for convert data into integer.
+
+convert into decimal:
+--------------
+parseFloat() is used for convert data into float value.
+
+Convert integer and float both:
+------------------------------
+Number(): is used for convert integer and float both data
+
+=======================================
+DOM Manipulating function:
+---------------------------
+text():used for set and get text from html text tag;
+      $("p").text("Hello");       // text
+html():used for set and get html of any html tag, similer as javascript innerHTML
+      $("p").html("<b>Bold</b>"); // html
+value():used for set and get value from input tag.
+        $("input").val();
+
+attr():used for add a new atribute in html tag;
+        $("p").attr("text-align","center");
+removeAttr():used for remove atribute from html tag,
+        $("img").removeAttr("width");
+
+append():use for add a new element in last
+        $("#list").append("<li>Last Item</li>"); //list ke andar last me ek nyi list add ho jayegi
+prepend():use for a new element in start
+        $("#list").prepend("<li>First Item</li>");//List ke andar shuruat me ek nyi list add ho jayegi;
+after():used for add a new element after the target element;
+        $("#list").after("<p>After list</p>"); //list ke baad me ek paragraph add ho jayega.
+before(): used for add a new element before the target element ;
+          $("#list").before("<p>Before list</p>");// list se pahle ek naya paragraph add ho jayega;
+
+remove(): used for delete the element 
+        $("li").remove()
+empty(): used for delete content in element but keep space.
+
+css():  used for implement dynamic css;
+      $("#box").css("border","2px solid red");
+addClass(): used for add a new class in target element;
+      $(".box").addClass("red");
+removeClass():used for remove class;
+      $(".box").removeClass("red");
+toggleClass():used for add and remove toggle class;
+      $(".box").toggleClass("red");
+
+//Traversing method
+parent(): used for immidiate parrent
+parents(): use for all parents,
+closest(): used for nearest parent
+      $("#child").closest("div"); // nearest div parent
+      👉 Sabse najdeeki matching ancestor milega (yaha pe closest <div>).
+find(): used for find inside parent;
+siblings():
+$("#child").siblings();     // all siblings
+👉 #child ke level pe jo aur elements hain, sab milege (same parent wale).
+next():
+$("#child").next();         // next sibling
+👉 #child ke baad wala element.
+prev():
+$("#child").prev();         // previous sibling
+👉 #child ke pehle wala element.
+
+
+Task 1:
+---------
+1):create a text box and button to find simple interest on button and display result on span tag.
+2):create a text box and button to find volume of sPhere click on button and display result on span tag.
+3):create a text box and button to find area of triangle (heros formula) and display result on another textbox.
+4):create a text box and enter number of days to calculate year ,month ,weak, and day in given number of days , display result on heading tag.
+
+Note: all result on text box only read , not editable.
+
+Task 2:
+---------
+1):create a textbox and check if given number is even or odd, display result on span tag.
+2):create a textbox and enter character if A/a then print angular with red color, if B/b then print Bootstrap with Green color, if C/c then print c# with Blue color, otherwise given message is invalid input.
+3): Generate a marksheet of diploma and display result in proper format and also display division of student.
+4):create a textbox and find biggest number in 3 number click on button also check when all numbers are same then given message is invalid input.
+5):create a textbox and input electricity unit and calculate electricity bill with given condition , if unit 50 the price 10rs., if unit 100 the price 15rs, if 150 unit the price 20rs.
+6):create a textbox and find Date of birth click on button and display data in span tag. 
+
+Data flow control:
+-------------------
+control statement :
+------------
+if statement:	for check single condition
+ladder if statement: for check multiple condition( else if)
+nested if : condition inside another condition
+else:	    when if is false then else is executed.
+
+
+Animated function():
+----------------
+1)hide 2)show 3)fadeIne 4)fadeout 5)fadeToogle 6)fafdeTo 7)slideup 8) slideToggle 9)slideDown 10)animated
+
+confirm():
+this is provide popup box and return type of this confirm() is Boolean type.
+
+prepend(): add element before.
+append(): add element after.
+empty(): delete data but not structure.
+remove():delete data with structur
+closest():
+next():
+nextAll:
+this: 
+find:
+
+task: create a textbox and print table of given number on span,
+
+=============================================
+=Dropdown binding using loop
+=Dropdown binding using array
+=Dropdown binding using list
+=Dropdown binding using json
+=============================================
+task= 
+//create a textbox to check given number is prime number.
+//create a textbox to check given number is perfect number.
+//create a textbox to check given number is armstrong number.
+//create a textbox to check given number is spy number.
+//create a textbox to check given number is neon number.
+//create a textbox to check given number is palindrome number.
+//create a textbox to check given number is magic number.
+//create a textbox and enter number and display reverse number in another textbox.
+//wap to swap first div tag data to another div tag.
+//wap to print table of given number and given color of alternate number.
+
+=======================================================
+Nested for loop:
+-----------------
+Nested for loop contains one or more for loop in another for loop.
+inner loop is risponsible for colomn and outer loop is responsible for rows.
+when outer loop execute one time, inner loop executes complete time.
+
+Syntax:
+--------
+for(initialization; condition; updation){
+  for(initialization; condition; updation){
+    //body of loop;
+  }
+}
+
+----------------------------------
+Task:
+-------
+* * * *
+  * * *
+    * *
+      *
+
+* * * *
+* * *
+* *
+*
+
+      *
+    * *
+  * * *
+* * * *
+
+    *
+   * *
+  * * *
+ * * * *
+* * * * *
+
+* * * * *
+ * * * *
+  * * *
+   * *
+    *
+
+*
+* *
+* * *
+* * * *
+* * *
+* *
+*
+
+* * * * *
+ * * * *
+  * * *
+   * *
+    *
+    *
+   * *
+  * * *
+ * * * *
+* * * * *
+
+* * * *
+  * * *
+    * *
+      *
+      *
+    * *
+  * * *
+* * * *
+
+5 4 3 2 1
+  4 3 2 1
+    3 2 1
+      2 1
+        1
+
+
+=======================================================
+Array :
+-------
+array is a collection of similer data types , but in javascript no official data types are available. So u can use array like list in jquery.
+In this concept we use index with zero to length-1,
+
+Ex:
+arr=["value1","value2"...]
+or 
+var arr=new Array(1,2,3..);
+
+========================
+array functions:
+-----------------
+push(): insert a new element in the last index of array.        |arr.push(3);
+pop():  remove the last element of array.                   |arr.pop()     
+unshift(): add a new element at the start in array              |arr.unshift(10)
+shift(): remove from start.                                     |arr.shift()
+concat(): used for merge to array elements.                     |arr1.concat(arr2);
+join(): convert array to string.                                |let arr = ["Ram", "Shyam", "Mohan"];   console.log(arr.join(" - ")); // "Ram - Shyam - Mohan"
+reverse(): used for reverse elements of array.                  |arr.reverse();
+sort():used for sorting elents of araay
+slice(): used for copy the array elements in another array. It does not affects to original element.   |arr.slice(fromWhereIndex, ToIndex);
+splice(): used for insert and remove element on given index.
+indexOf():return the fisrt index of given element
+lastIndexOf():return index of last occurance.
+includes():return true if find
+foreach()://traverse every element, and apply a function on every elements.
+map(): used for apply a function on every element of array and return a new array.
+filter(): used for filter elements on the base of given condition from array.
+some(): check if any elements passesthe test. | arr.some(x=>x%2===0)//true
+every():check if all elements passes thetest | arr.every(x=>x%2===0)// true/false return
+find(): return first element that passes.
+findIndex():return first first elements index.
+findLast(): return last element that passes the test
+findLastIndex():return last elements index that passes the test. 
+reduce(): reduces array to single value | [1,2,3,4].reduce((a,b)=> a+b,0) //10
+fill(): fills array with static value. [1,2,3].fill(0)// [0,0,0]
+at(): return element at given index , it supports negative indexing(-1)
+flat():
+flatMap():
+fill():
+from():
+iSAray():check if a value is an array. executes a function for each element.
+toString(): converts array to string. [1,2,3].tostring(); // "1,2,3" 
+
+
+===================================================
+strings in javascript:
+----------------------
+string is a collection of characters of array. 
+
+
+string methods.
+
+
+=================================================
+SQL Database:
+-------------
+database is used for store data and information.
+database is used for insert update and retrieve any type of information according to need.
+most powerful databse 
+
+operators in SQL:
+-----------------
+Operator is a symbol used for perform relation between two or more operands.
+
+
+types:
+-------
+Arithmatic operator.
+---------------------
+addition: +
+substraction: -
+multiply: *
+devide: /
+modulas: %
+
+Logical operator
+------------------
+and , or, not
+
+relational operator.
+--------------------
+< > <= >=
+assignment operator.
+--------------------
+=
+
+betwise operator
+------------------
+& ! . ^
+
+conditional operator.
+--------------------
+where 
+=============================================
+datatypes in SQL:
+-----------------
+varchar(size): used for string data;
+nvarchar(size): used for also string data and generally used for store hindi characters;
+int: this is used for small digits.
+bigint: this is used for large digits.
+decimal : this is used for decimal valu with range.
+float/double: used for small and large type decimal values.
+bit: this is used for true and false data.
+date: used for store date.
+datetime: date and time both.
+---------------------------------
+How to add two numbers in SQL
+select 10+10 as 'total'
+
+How to sub two numbers in SQL
+select 10-5 as 'total'
+
+How to mulitiple two numbers in SQL
+select 10*10 as 'total'
+
+How to divide two numbers in SQL
+select 10/3 as 'total'
+
+How to find reminder in SQL
+select 10%3 as 'total'
+
+how to use binary set:
+select 4&5 as total
+select 4|5 as total
+select 4^5 as total
+select 4.5 as total
+select 10.4*3.5 as total
+select 'a'+'a' as total
+select 'Arcane'+'Programming' as 'name'
+==============================================
+SQL Commands=>
+----------------
+
+How to create database.
+-----------------------
+Synrax: create database databse_name.
+ex:     create databse App2025
+
+How to create table.
+-----------------------
+create table table-name
+(
+  col-name datatype(size),
+  col-name datatype(size),
+  .....
+  .....
+);
+
+How to insert data into table.
+-----------------------
+
+insert into table_name values(val1,val2,val3....)
+or
+insert into table_name(col1,col2..) values(val1,val2...)
+
+insert multiple values into table:
+-----------------------------------
+insert into table_name values
+(val1,val2,val3....),
+(val1,val2,val3....),
+(val1,val2,val3....)
+.
+.
+.
+
+How to display all records:
+---------------------------
+select * from table_name;
+
+Dispay data bsed on condition:
+------------------------------
+select * from student where name='brock'
+
+How to display perticular column:
+----------------------------------
+syntax:select col1, col2... from table_name;
+ex: select rollNo,name from student where name='brock'
+
+===================================================
+Keys in SQL:
+-------------
+key is used for security purpose and also provide uniqe identification,
+
+Types of key:
+--------------
+1)primary key:
+---------------
+primary key is used for uniqe identification.
+primary key can not be null.
+in single table we can declare only one primary key.
+primary key keyword are used to dclare primary key.
+
+syntax:
+--------
+create table table_name(
+  roll int primary key,
+  col1..
+  col2..
+  .
+  .
+)
+
+2)uniqe key:
+--------------
+uniqe key also provide uniqe identification 
+uniqe key keyword are used to declare uniqe key,
+In a single table we can declare multiple uniqe key.
+uniqe key can be null or can not be null.
+
+Synatx:
+--------
+create table table_name
+(
+  col1 primary key,
+  col2 uniqe
+)
+
+ex:
+student
+---------
+roll pk
+name 
+email uk
+mobile uk
+pan uk
+adhar uk
+
+create table employee
+(
+  eid int primary key,
+  name varchar (50),
+  email varchar(50) unique,
+  pan varchar(20) unique
+);
+
+3) Foreign key:
+---------------
+froeign key is a concept which provide relation between two or more table .
+foriegn key concept used in join operaton
+In a first table of primary key and in second table of foriegn key.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+===================================================
+🌐 Professional Website Style Guide
+🎨 Color Palette (60–30–10 Rule)
+
+Primary (30%) → #2563EB (Blue) → Buttons, links, highlights.
+
+Secondary (10%) → #F59E0B (Amber/Orange) → Accents, icons, hover states.
+
+Background (60%) → #F9FAFB (Light Gray/White) → Page background.
+
+Text Colors
+
+Primary text: #111827 (Dark Gray → easy to read)
+
+Secondary text: #6B7280 (Muted Gray for subtitles, less important info)
+
+Footer / Navbar dark → #1F2937 (Almost black, looks professional).
+
+✅ Ye palette corporate + modern look ke liye safe hai.
+
+✍️ Typography
+
+Font Pairing (Google Fonts – free & popular)
+
+Headings → Poppins
+ (bold, modern, sans-serif)
+
+Body Text → Roboto
+ (clean, readable, sans-serif)
+
+📏 Font Sizes (Responsive)
+
+H1 (Main Title / Hero Section) → 48px desktop / 32px mobile
+
+H2 (Section Titles) → 32px desktop / 24px mobile
+
+H3 (Card Titles, Sub-headings) → 20px
+
+Paragraphs (Body Text) → 16px
+
+Small Text (Footer, captions) → 13–14px
+
+📐 Spacing & Layout
+
+Line-height for body → 1.6
+
+Headings line-height → 1.3
+
+Section padding → 60px top/bottom (desktop), 30px (mobile)
+
+Card padding → 20px
+
+🖥 Section-wise Application
+
+Header/Navbar
+
+Background → Dark (#1F2937)
+
+Text → White (#FFFFFF)
+
+Links hover → Amber (#F59E0B)
+
+Hero Section
+
+Background → Light (#F9FAFB)
+
+H1 → Bold Poppins, Blue color (#2563EB)
+
+Subtitle → Roboto, Gray text (#6B7280)
+
+CTA Button → Blue background + White text (hover Amber).
+
+Features / Cards
+
+Title (H3) → Poppins, 20px, Blue text.
+
+Body → Roboto, 15–16px, Dark Gray.
+
+Footer
+
+Background → Dark Gray (#1F2937)
+
+Text → Light Gray (#D1D5DB)
+
+Links hover → Blue (#2563EB)
+
+⚡ Example CSS Snippet
+/* Fonts */
+body {
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  color: #111827;
+  line-height: 1.6;
+  background-color: #F9FAFB;
+}
+
+h1, h2, h3 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  color: #2563EB;
+  line-height: 1.3;
+}
+
+h1 { font-size: 48px; }
+h2 { font-size: 32px; }
+h3 { font-size: 20px; }
+
+p { color: #6B7280; }
+
+.navbar, footer {
+  background-color: #1F2937;
+  color: #FFFFFF;
+}
+
+.btn-primary {
+  background-color: #2563EB;
+  color: #FFFFFF;
+  padding: 12px 24px;
+  border-radius: 6px;
+}
+
+.btn-primary:hover {
+  background-color: #F59E0B;
+  color: #FFFFFF;
+}
+

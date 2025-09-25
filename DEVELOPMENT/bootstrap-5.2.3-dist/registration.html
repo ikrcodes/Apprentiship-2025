@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <style>
+    body {
+      background-color: #766d6e; /* Light pink bg like your image */
+    }
+    .form-container {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container mt-5">
+    <div class="row">
+    <div class="col-sm-2"></div>
+    <div class="form-container col-sm-8">
+      <h2 class="text-danger fs-1">Student Registration Form</h2>
+      <hr class="height-2 bg-dander box-shadow">
+      <form>
+
+        <div class="row g-3">
+          <!-- Roll No -->
+          <div class="col-sm-6">
+            <label class="form-label">Roll No.</label>
+            <input type="text" class="form-control" placeholder="Enter Roll No">
+          </div>
+
+          <!-- Student Name -->
+          <div class="col-sm-6">
+            <label class="form-label">Student Name</label>
+            <div class="row g-2">
+              <div class="col-sm-6">
+                <input type="text" class="form-control" placeholder="First Name">
+              </div>
+              <div class="col-sm-6">
+                <input type="text" class="form-control" placeholder="Last Name">
+              </div>
+            </div>
+          </div>
+
+          <!-- Father's Name -->
+          <div class="col-sm-6">
+            <label class="form-label">Father's Name</label>
+            <input type="text" class="form-control" placeholder="Enter Father's Name">
+          </div>
+
+          <!-- Date of Birth -->
+          <div class="col-sm-6">
+            <label class="form-label">Date of Birth</label>
+            <input type="date" class="form-control" placeholder="Enter DOB">
+          </div>
+
+          <!-- Mobile -->
+          <div class="col-sm-6">
+            <label class="form-label">Mobile No.</label>
+            <div class="input-group">
+              <span class="input-group-text">+91</span>
+              <input type="text" class="form-control" placeholder="Enter Mobile No">
+            </div>
+          </div>
+
+          <!-- Email -->
+          <div class="col-sm-6">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control" placeholder="Enter Email">
+          </div>
+
+          <!-- Password -->
+          <div class="col-sm-6">
+            <label class="form-label">Password</label>
+            <input type="password" class="form-control" placeholder="Enter Password">
+          </div>
+
+          <!-- Gender -->
+          <div class="col-sm-6">
+            <label class="form-label">Gender</label>
+            <select class="form-select">
+              <option selected disabled>-- Select Gender --</option>
+              <option>Male</option>
+              <option>Female</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <!-- Department -->
+          <div class="col-sm-12">
+            <label class="form-label">Department</label><br>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="checkbox" value="CSE">
+              <label class="form-check-label">CSE</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="checkbox" value="IT">
+              <label class="form-check-label">IT</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="checkbox" value="ECE">
+              <label class="form-check-label">ECE</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="checkbox" value="Civil">
+              <label class="form-check-label">Civil</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="checkbox" value="Mech">
+              <label class="form-check-label">Mech</label>
+            </div>
+          </div>
+
+          <!-- Course -->
+          <div class="col-sm-12">
+            <label class="form-label">Course</label>
+            <select class="form-select">
+              <option selected disabled>-- Select Current Course --</option>
+              <option>Diploma</option>
+              <option>B.Tech</option>
+              <option>M.Tech</option>
+              <option>BCA</option>
+              <option>MCA</option>
+            </select>
+          </div>
+
+          <!-- Student Photo -->
+          <div class="col-sm-6">
+            <label class="form-label">Student Photo</label>
+            <input type="file" class="form-control">
+          </div>
+
+          <!-- City -->
+          <div class="col-sm-6">
+            <label class="form-label">City</label>
+            <input type="text" class="form-control" placeholder="Enter City">
+          </div>
+
+          <!-- Address -->
+          <div class="col-sm-12">
+            <label class="form-label">Address</label>
+            <textarea class="form-control" rows="3" placeholder="Enter Address"></textarea>
+          </div>
+
+          <div class="col-sm-12 text-center">
+            <button type="submit" class="btn btn-danger mt-3">Register</button>
+          </div>
+        </div>
+
+      </form>
+    </div>
+     <div class="col-sm-2"></div>
+     </div>
+  </div>
+
+</body>
+</html>

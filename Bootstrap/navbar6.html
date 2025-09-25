@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive</title>
+    <style>
+        *{
+            padding:0;
+            margin:0;
+            box-sizing:border-box;
+            font-family: "Work-Sans",sans-serif;
+        }
+       .header{
+        padding:0,30px;
+        height: 60px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: rgb(242, 242, 255);
+
+       }
+       .header h3{
+        font-size: 30px;
+       }
+       .navbar-list{
+        display: flex;
+        list-style: none;
+       }
+       li{
+        padding: 5px;
+       }
+       .nav-link{
+        padding: 0 15px;
+        text-decoration-line: none;
+        font-size: 20px;
+        font-weight: 550;
+       }
+       
+       li:hover,li:active{
+        font-size: 21px;
+        background-color: rgb(215, 216, 218);
+        transition: 0.2s;
+       }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <h3>COMPANY LOGO</h3>
+
+        <nav class="navbar">
+            <ul class="navbar-list">
+                <li><a class="nav-link" href="">Home</a></li>
+                <li><a class="nav-link" href="">About</a></li>
+                <li><a class="nav-link" href="">Service</a></li>
+                <li><a class="nav-link" href="">Gallery</a></li>
+                <li><a class="nav-link" href="">Contact us</a></li>
+            </ul>
+        </nav>
+    </header>
+</body>
+</html>

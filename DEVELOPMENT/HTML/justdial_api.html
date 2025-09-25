@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JustDial API Fetch</title>
+</head>
+<body>
+    <input type="text" placeholder="Enter Business URL" id="bizUrl" size="80">
+    <input type="button" id="btn" value="Search">
+    <br><br>
+
+    <span>Business Name: </span>
+    <span id="bizName"></span>
+    <br>
+    <span>Address: </span>
+    <span id="bizAddress"></span>
+    <br>
+    <span>Phone: </span>
+    <span id="bizPhone"></span>
+
+    <script>
+        var button = document.getElementById("btn");
+
+        async function getData(businessUrl){
+            const url = "https://justdial-jd-unofficial.p.rapidapi.com/fetch_profile";
+            const options = {
+                method: "POST",
+                headers: {
+                    "x-rapidapi-key": "23b2dd464amshf4f262f500cfa19p1d2bf0jsn575f1c3838a5",
+                    "x-rapidapi-host": "justdial-jd-unofficial.p.rapidapi.com",
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify({
+                    business_url: businessUrl
+                })
+            };
+
+            let response = await fetch(url, options);
+            return response;
+        }
+
+        button.addEventListener("click", async function(){
+            var bizUrl = document.getElementById("bizUrl").value;
+            try {
+                var result = await getData(bizUrl);
+                var data = await result.json();
+                console.log(data);
+
+                document.getElementById("bizName").innerText = data?.business_name || "N/A";
+                document.getElementById("bizAddress").innerText = data?.address || "N/A";
+                document.getElementById("bizPhone").innerText = data?.phone || "N/A";
+
+            } catch (error) {
+                console.error("Error:", error);
+                alert("Something went wrong!");
+            }
+        });
+    </script>
+</body>
+</html>

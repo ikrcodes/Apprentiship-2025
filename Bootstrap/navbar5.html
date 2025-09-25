@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Navbar</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet">
+    <style>
+        /* Navbar customization */
+        .navbar {
+            background-color: #f5f6f7;
+        }
+
+      
+
+        .nav-item .dropdown-menu {
+            background-color: #f5f6f7;
+        }
+
+        .nav-item .dropdown-menu .dropdown-item {
+            color: black !important;
+        }
+
+        .nav-item .dropdown-menu .dropdown-item:hover {
+            background-color: #495057;
+        }
+        .fa{
+            margin: 0 10px;
+            font-size: 25px;
+        }
+        .fa-brands{
+            font-size: 20px;
+            margin:0 8px;
+        }
+
+        /* Responsive styling for mobile/tablet */
+        @media (max-width: 991px) {
+            .searchbox-container {
+                display: block !important;
+                width: 90%;
+                margin: 10px auto;
+            }
+            .navbar-nav {
+                text-align: center;
+            }
+        }
+
+        @media (min-width: 992px) {
+            .searchbox-container {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+<!-- First Navbar---
+<nav class="navbar navbar-default top-navbar">
+    <div class="container-fluid">
+        <ul class="navbar-header">
+            <li><a href="#" class="navbar-brand">24x7 available</a></li>
+            <li><a href="#" class="navbar-brand">track orders</a></li>
+            <li><a href="#" class="navbar-brand">help!</a></li>
+        </ul>
+        <ul class="navbar-right">
+            <li><a href="#" class="navbar-brand"><i class="fa fa-instagram"></a></li>
+            <li><a href="#" class="navbar-brand"><i class="fa fa-facebook"></a></li>
+            <li><a href="#" class="navbar-brand"><i class="fa fa-twitter"></a></li>
+            <li><a href="#" class="navbar-brand"><i class="fa fa-linkdin"></a></li>
+            
+        </ul>
+    </div>
+</nav> 
+-->
+<nav class="navbar navbar-expand-lg">
+        <!-- Collapsible Content (Navigation Links + Search Box for Large Screens) -->
+    <div class="collapse navbar-collapse" >
+        <!-- offers -->
+    <a class="navbar-brand mx-2 bg-danger ms-3" href="#" style="padding:3px 10px; border-radius: 5px; border: 2px solid rgb(2, 154, 90); color: whitesmoke;">Offers</a>
+
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item active">
+                <a class="nav-link" href="#">24x7 available</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#">track orders</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#">help!</a>
+            </li>
+        </ul>
+
+
+        <!--  icons for larger screens -->
+        <div class="d-none d-lg-flex me-3">
+            <a href="#" class="nav-link">
+                <i class="  fa-brands fa-instagram"></i>
+            </a>
+            <a href="#" class="nav-link">
+                <i class=" fa-brands fa-facebook"></i>
+            </a>
+            <a href="#" class="nav-link">
+                <i class=" fa-brands fa-x-twitter"></i>
+            </a>
+            <a href="#" class="nav-link">
+                <i class=" fa-brands fa-linkedin-in"></i>
+            </a>
+        </div>
+    </div>
+</nav>
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg ">
+    <div class="container-fluid">
+        <!-- Toggle button on the left for smaller screens -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Company Name -->
+        <a class="navbar-brand mx-2" href="#">Company Name</a>
+
+        <!-- Cart and User icons for smaller screens -->
+        <div class="d-flex d-lg-none">
+            <a href="#" class="nav-link">
+                <i class="fa fa-shopping-cart fa-lg"></i>
+            </a>
+            <a href="#" class="nav-link">
+                
+                <i class="fa fa-regular fa-circle-user fa-lg"></i>
+            </a>
+        </div>
+
+        <!-- Collapsible Content (Navigation Links + Search Box for Large Screens) -->
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item active">
+                    <a class="nav-link" href="#">Home</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="servicesDropdown" role="button" data-bs-toggle="dropdown"
+                       aria-expanded="false">
+                        Services
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
+                        <li><a class="dropdown-item" href="#">Service 1</a></li>
+                        <li><a class="dropdown-item" href="#">Service 2</a></li>
+                        <li><a class="dropdown-item" href="#">Service 3</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Contact Us</a>
+                </li>
+            </ul>
+
+           
+
+            <!-- Search box on larger screens -->
+            <form class="d-none d-lg-flex">
+                <input class="form-control me-2" type="search" placeholder="Search products... " aria-label="Search" style="width:300px;">
+                <button class="btn btn-outline-light btn-danger" type="submit">Search</button>
+            </form>
+
+            <!-- Cart and User icons for larger screens -->
+            <div class="d-none d-lg-flex">
+                <a href="#" class="nav-link">
+                    <i class="fa fa-solid fa-cart-plus "></i>
+                </a>
+                <a href="#" class="nav-link">
+                    <i class="fa fa-user-circle "></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Search box for smaller screens, always displayed below toggle button -->
+    <div class="searchbox-container d-lg-none">
+        <form class="d-flex">
+            <input class="form-control me-2" type="search" placeholder="Search products..." aria-label="Search">
+            <button class="btn btn-outline-light btn-danger" type="submit">Search</button>
+        </form>
+    </div>
+</nav>
+
+<!-- Bootstrap 5 JS and dependencies -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

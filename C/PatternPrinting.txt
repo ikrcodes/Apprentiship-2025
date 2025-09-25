@@ -1,0 +1,24 @@
+//Nested for loop contains one or more for loops.
+//Nested for loop is also used for rows and colomns.
+//Outer loop is responsible for rows *& innner loop is responsible for colomns.
+//When outer loops executes one time then inner loop executes coplete time.
+//Syntax:
+/*
+for(initialization1; condition1; updation1){
+    for(initialization2; condition2; updation){
+        Body for inner loop 
+    }
+  Body for outer loop
+}
+*/
+
+* * * *     *           * * * *     1           1                        *
+* * * *     * *           * * *     1 2         2 2                    * *
+* * * *     * * *           * *     1 2 3       3 3 3                * * *
+* * * *     * * * *           *     1 2 3 4     4 4 4 4            * * * *
+
+a           E                  *       * * * * *      A 
+b b         D D               * *       * * * *      B b
+c c c       C C C            * * *       * * *      C C C 
+d d d d     B B B B         * * * *       * *      D D D D 
+            A A A A A      * * * * *       *      E E E E E 

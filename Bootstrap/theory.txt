@@ -1,0 +1,67 @@
+bootstrap is a framework of css using jquery.
+bootstrap contains some predefined class selectors forperform specific css.
+bootstrap is used for responsive web pages like mobile view tablet view.
+bootstraplatest version is bootstrap 5.0
+bootstrap interrnaly used jquery for animate content or any dynamic content.
+we know that jquery is a library of javascript devloped by JOHN RESIG in 2006.
+
+Some predefined class in bootstrap----->
+====================================
+1) grid class=
+----------------
+col-xs-12: this class isused for small devices.
+col-sm-12: this class is usedfor normal smalldevice  : mobile
+col-lg-12: this is used for large devices.
+col-md-12: this is used for medium devices.
+col-xl-12: this is used for large devices.
+
+Here col stands for coloumns and 12 is tells about 12 coloumn;
+
+2) Text class=
+----------------
+text-center
+text-succes
+text-info
+text-uppercase,text-capitalize.
+text-danger.....................etc.
+
+3) Button class=
+----------------
+btn-info.
+btn-large.
+btn-large.
+btn-danger.
+btn-succes.
+btn-default;
+
+4) Table class=
+----------------
+table table-responsive;
+table table-condensed.
+table table.stipped.
+succes,info,danger....etc
+
+5) image class=
+----------------
+img-responsive
+img-circle
+image-rounded
+img-thumbnail..etc
+
+6) fa fa-icons class=
+----------------
+fa fa-phone
+fa fa-facebook
+fa fa-whatsapp
+fa fa-google
+fa-youtube
+fa-email
+fa-envelope
+fa-instagram
+fa-anchor
+fa-edit
+fa-pencil
+fa-facebook-square.......etc.
+
+
+

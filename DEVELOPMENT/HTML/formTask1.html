@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form task-1</title>
+</head>
+<body>
+    <form action="">
+        <h3><font color="red">Donor Information:</font></h3>
+        <label for="fname">First Name<font color="red">*</font>:</label>
+        <input type="text" id="fname" name="firstname" required><br>
+
+        <label for="lname">Last Name<font color="red">*</font>:</label>
+        <input type="text" id="lname" name="lastname" required><br>
+
+        <label for="company">Company:</label>
+        <input type="text" id="company" name="company"><br>
+
+        <label for="add1">Address 1<font color="red">*</font>:</label>
+        <input type="text" id="add1" name="adress1" required><br>
+
+        <label for="add2">Address 2<font color="red">*</font>:</label>
+        <input type="text" id="add2" name="adress2" required><br>
+
+        <label for="city">City<font color="red">*</font>:</label>
+        <input type="text" id="city" name="city" required><br>
+
+        <label for="state">State<font color="red">*</font>:</label>
+        <select name="state" id="state">
+            <option value="none" selected disabled hidden>---Select state---</option>
+            <option value="punjab">Punjab</option>
+            <option value="Hariyana">Hariyana</option>
+            <option value="Uttar Pradesh">Uttar Pradesh</option>
+            <option value="Uttarakhand">Uttarakhand</option>
+        </select>
+        <br>
+        <label for="zip">Zip Code<font color="red">*</font>:</label>
+        <input type="text" id="zip" name="zip" required><br>
+
+        <label for="contry">Contry<font color="red">*</font>:</label>
+        <select name="contry" id="contry">
+            <option value="none" selected disabled hidden>---Select contry---</option>
+            <option value="india">India</option>
+        </select><br>
+        <label for="phone">phone<font color="red">*</font></label>
+        <input type="tel" id="phone" name="phone" required><br>
+        <label for="fax">Fax</label>
+        <input type="tel" id="fax" name="fax" ><br>
+        <label for="email">Email<font color="red">*</font>:</label>
+        <input type="email" id="email" name="email" required><br>
+        <label for="dm">Donation Amount<font color="red">*</font>:</label>
+        
+        <input type="radio" id="dm" name="donation" value="50" required>50$
+        <input type="radio" id="dm" name="donation" value="75" required>75$
+        <input type="radio" id="dm" name="donation" value="100" required>100$
+        <input type="radio" id="dm" name="donation" value="other" required>Other
+        <br>
+        <label for="other">If other, please specify:</label>
+        <input type="text" id="other" name="other"><br>
+        <label for="">Recurring Donation</label>
+        <input type="checkbox" id="recurring" name="recurring" value="yes"> I am interested in giving on a regular basis. Monthly credit card $ <input type="text" id="amount" name="amount"> for <input type="number" name="month"> months.<br>
+        <h3><font color="red">Honorarium and Memorial Donation information</font></h3><br>
+        <label for="hgf">I would like to make this donation</label>
+        <input type="radio" id="hgf" name="donationtype" value="honor" required>to honor
+        <input type="radio" id="hgf" name="donationtype" value="memory" required>in memory of<br>
+        <label for="">Name</label>
+        <input type="text"  name="hname"><br>
+        <label for="">Acknowledgement donation to</label>
+        <input type="text"  name="adt"><br>
+        <label for="add">Address 2:</label>
+        <input type="text" id="add" name="adress" ><br>
+
+        <label for="city">City:</label>
+        <input type="text" id="city" name="city" ><br>
+
+        <label for="state">State:</label>
+        <select name="state" id="state">
+            <option value="none" selected disabled hidden>---Select state---</option>
+            <option value="punjab">Punjab</option>
+            <option value="Hariyana">Hariyana</option>
+            <option value="Uttar Pradesh">Uttar Pradesh</option>
+            <option value="Uttarakhand">Uttarakhand</option>
+        </select>
+        <br>
+        <label for="zip">Zip :</label>
+        <input type="text" id="zip" name="zip" ><br>
+    <h3><font color="red">Additional information</font></h3><br>
+    <p>please enter your name, comapany or organigation as you would like it to appear in our applications.</p>
+    <label for="n">Name</label>
+    <input type="text" id="n" name="n" ><br>
+
+    <input type="checkbox" name="" id=""> I would like my gift to remain anonymous.<br>
+    <input type="checkbox" name="" id="">My employer will match my gift. (company name)<input type="text" name="companyname"><br>
+    <input type="checkbox" name="" id="">I would like to receive information about including
+        <br><br>
+    <input type="submit" value="submit">
+    <input type="reset" value="reset">
+
+    </form>
+</body>
+</html>

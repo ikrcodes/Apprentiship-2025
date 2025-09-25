@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>api fetch</title>
+</head>
+<body>
+    <input type="text" placeholder="Enter city name" id="city">
+    <input type="button" id="btn" value="search">
+    <br>
+    <br>
+    <span>Temprature:</span>
+    <span id="temp"></span>
+    </table>
+    <script>
+        //https://api.weatherapi.com/v1/current.json?key=641a7294a040400c8d745150252509&q=London&aqi=yes
+        var button=document.getElementById("btn");
+
+        async function getData(cityName){
+            var response= await fetch(`https://api.weatherapi.com/v1/current.json?key=641a7294a040400c8d745150252509&q=${cityName}&aqi=yes`);
+            return response;
+        }
+
+        button.addEventListener("click",async function(){
+            var city=document.getElementById("city").value;
+            var result= await getData(city);
+            var data = await result.json();
+            console.log(data);
+            var temp=document.getElementById("temp");
+            temp.innerText=data.current.temp_c
+        })
+    </script>
+</body>
+</html>
